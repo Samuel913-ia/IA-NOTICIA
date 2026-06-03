@@ -1,0 +1,136 @@
+texto,sentimento
+"A economia portuguesa cresceu 3% este trimestre, superando as expectativas dos analistas.",positivo
+"O governo anunciou novos investimentos em infraestrutura e educação pública.",positivo
+"As exportações nacionais atingiram um recorde histórico em 2024.",positivo
+"A bolsa subiu significativamente após resultados empresariais positivos.",positivo
+"Novo hospital inaugurado na região norte beneficiará milhares de cidadãos.",positivo
+"Empresa tecnológica portuguesa recebe prémio de inovação europeu.",positivo
+"Taxa de desemprego cai para mínimos históricos no país.",positivo
+"Investigadores descobrem nova terapia eficaz contra doença rara.",positivo
+"Acordo comercial beneficia exportadores nacionais no mercado asiático.",positivo
+"Energia renovável atinge 80% da produção elétrica nacional.",positivo
+"Crise económica agrava-se com inflação a atingir máximos em 30 anos.",negativo
+"Governo enfrenta críticas severas por cortes no orçamento da saúde.",negativo
+"Número de desempregados aumenta pelo terceiro mês consecutivo.",negativo
+"Empresas enfrentam falências em massa devido à recessão global.",negativo
+"Protestos violentos eclodem nas principais cidades do país.",negativo
+"Escândalo de corrupção envolve altos funcionários do governo.",negativo
+"Inundações destroem centenas de casas no sul do país.",negativo
+"Greve geral paralisa transportes e serviços públicos.",negativo
+"Preços dos combustíveis sobem para valores record causando revolta.",negativo
+"Fuga de dados expõe informações pessoais de milhões de utilizadores.",negativo
+"Parlamento debate proposta de lei sobre habitação sem consenso.",neutro
+"Banco central mantém taxa de juro na reunião de setembro.",neutro
+"Relatório revela dados sobre o consumo energético nacional.",neutro
+"Governo publica novo regulamento sobre telecomunicações.",neutro
+"Conferência internacional sobre clima reúne líderes mundiais em Lisboa.",neutro
+"Instituto divulga estatísticas sobre o mercado de trabalho.",neutro
+"Ministério anuncia calendário escolar para o próximo ano letivo.",neutro
+"Empresa apresenta resultados financeiros do segundo trimestre.",neutro
+"Câmara municipal aprova plano de urbanização para zona periférica.",neutro
+"Relatório anual do banco de portugal é publicado amanhã.",neutro
+"Crescimento económico surpreende positivamente analistas do setor.",positivo
+"Novo acordo de paz traz esperança após anos de conflito.",positivo
+"Startups portuguesas atraem investimento recorde estrangeiro.",positivo
+"Sistema de saúde recebe elogios internacionais por eficiência.",positivo
+"Programa social reduz pobreza em 15% na última década.",positivo
+"Seca severa afeta colheitas em toda a região mediterrânica.",negativo
+"Ataque cibernético compromete infraestrutura crítica do país.",negativo
+"Naufrágio trágico resulta em dezenas de desaparecidos no mediterrâneo.",negativo
+"Tensões diplomáticas entre países vizinhos escalam rapidamente.",negativo
+"Colapso de edifício histórico deixa feridos e danos irreparáveis.",negativo
+"Câmara revê plano de mobilidade para o centro histórico.",neutro
+"Orçamento suplementar é submetido ao parlamento para aprovação.",neutro
+"Agência ambiental publica relatório sobre qualidade do ar.",neutro
+"Universidade lança novo programa de doutoramento em inteligência artificial.",neutro
+"Tribunal adia decisão sobre caso de propriedade intelectual.",neutro
+"Angola regista crescimento do PIB de 4,2% impulsionado pelo sector petrolífero.",positivo
+"Luanda inaugura maior parque solar do país reduzindo dependência do petróleo.",positivo
+"Governo angolano lança programa de habitação para um milhão de famílias.",positivo
+"Angola e China assinam acordo histórico de cooperação económica e tecnológica.",positivo
+"Produção agrícola em Angola cresce 30% após reformas no sector rural.",positivo
+"Novo porto de Luanda modernizado atrai investimento internacional.",positivo
+"Angola regista queda significativa na mortalidade infantil segundo a OMS.",positivo
+"Sector das telecomunicações em Angola expande cobertura a zonas rurais.",positivo
+"Empresa angolana de tecnologia vence prémio africano de inovação.",positivo
+"Universidade Agostinho Neto estabelece parceria com instituições europeias.",positivo
+"Conflito armado no leste de Angola deixa populações deslocadas sem apoio.",negativo
+"Corrupção generalizada trava desenvolvimento económico em Angola segundo relatório.",negativo
+"Crise de abastecimento de água afeta dois terços da população de Luanda.",negativo
+"Angola regista aumento preocupante de casos de malária no interior do país.",negativo
+"Inflação em Angola corrói poder de compra das famílias mais vulneráveis.",negativo
+"Seca extrema devasta províncias do sul de Angola destruindo colheitas.",negativo
+"Violência policial contra manifestantes em Luanda gera condenação internacional.",negativo
+"Sistema prisional angolano enfrenta superlotação grave segundo relatório da ONU.",negativo
+"Cortes de energia elétrica frequentes paralisam indústria e comércio em Angola.",negativo
+"Tribunal angolano condena jornalista por reportagem sobre corrupção governamental.",negativo
+"Ministério das Finanças de Angola apresenta orçamento para o próximo exercício.",neutro
+"Banco Nacional de Angola publica relatório trimestral sobre política monetária.",neutro
+"Angola realiza recenseamento populacional pela primeira vez em duas décadas.",neutro
+"Delegação angolana participa em cimeira da União Africana em Adis Abeba.",neutro
+"Governo angolano aprova nova lei sobre investimento privado estrangeiro.",neutro
+"Angola assina tratado de livre comércio com países da SADC.",neutro
+"Ministério da Educação de Angola divulga resultados dos exames nacionais.",neutro
+"Companhia aérea TAAG Angola Airlines abre nova rota para o Brasil.",neutro
+"Angola aprova plano nacional de desenvolvimento sustentável até 2030.",neutro
+"Governo angolano nomeia novos embaixadores em cinco países.",neutro
+"África do Sul regista crescimento económico impulsionado pelo sector mineiro.",positivo
+"Nigéria lança programa de eletrificação rural beneficiando 10 milhões de pessoas.",positivo
+"Quénia torna-se líder africano em energia geotérmica renovável.",positivo
+"Ruanda recebe prémio internacional por avanços em saúde pública.",positivo
+"Etiópia inaugura maior barragem hidroelétrica do continente africano.",positivo
+"Egito expande rede de metro do Cairo aliviando congestionamento histórico.",positivo
+"Gana regista índices recordes de crescimento atraindo investimento estrangeiro.",positivo
+"Marrocos torna-se hub tecnológico africano com novo parque de inovação.",positivo
+"União Africana aprova fundo histórico para financiar infraestrutura continental.",positivo
+"Senegal descobre reservas de gás natural prometendo transformar a economia.",positivo
+"Conflito no Sudão provoca maior crise humanitária do continente com milhões de deslocados.",negativo
+"Terrorismo no Sahel expande-se ameaçando estabilidade de vários países africanos.",negativo
+"Seca devastadora no Corno de África deixa 20 milhões em situação de fome.",negativo
+"Golpe de estado no Gabão derruba governo eleito democraticamente.",negativo
+"Cólera reaparece em vários países africanos devido à falta de água potável.",negativo
+"Exploração ilegal de recursos naturais na RDC financia conflitos armados.",negativo
+"Epidemia de ébola ameaça regiões rurais da África Ocidental.",negativo
+"Tráfico humano aumenta em rotas migrantes do norte de África.",negativo
+"Corrupção sistémica impede distribuição de ajuda humanitária no Zimbabué.",negativo
+"Inundações na África Oriental destroem colheitas e infraestruturas vitais.",negativo
+"Cimeira da União Africana debate agenda de desenvolvimento para a próxima década.",neutro
+"Banco Africano de Desenvolvimento aprova financiamento para projetos de infraestrutura.",neutro
+"África do Sul assume presidência rotativa da SADC por um ano.",neutro
+"Comissão Económica da ONU para a África publica relatório anual sobre crescimento.",neutro
+"Países africanos debatem reforma do sistema de votação na União Africana.",neutro
+"Nigéria realiza eleições presidenciais com observadores internacionais presentes.",neutro
+"Marrocos e Argélia mantêm fronteiras fechadas em disputa diplomática.",neutro
+"Conferência pan-africana sobre mudanças climáticas realiza-se em Nairóbi.",neutro
+"Tanzânia anuncia plano de expansão da rede ferroviária nacional.",neutro
+"Autoridades africanas debatem regulação das criptomoedas no continente.",neutro
+"União Europeia aprova maior pacote de estímulo económico da sua história.",positivo
+"Alemanha lidera transição energética europeia com recordes de energia solar.",positivo
+"França anuncia plano ambicioso de reindustrialização criando 500 mil empregos.",positivo
+"Acordo de paz histórico resolve décadas de tensão entre países balcânicos.",positivo
+"Comissão Europeia aprova investimento recorde em investigação e inovação.",positivo
+"Taxa de desemprego na zona euro cai para mínimo histórico de 6%.",positivo
+"Itália lança programa de regeneração urbana revitalizando cidades do sul.",positivo
+"Espanha torna-se líder europeu em produção de energia eólica offshore.",positivo
+"Países nórdicos estabelecem modelo europeu de bem-estar social sustentável.",positivo
+"Parlamento Europeu aprova legislação pioneira sobre inteligência artificial.",positivo
+"Guerra na Ucrânia provoca crise energética e humanitária sem precedentes na Europa.",negativo
+"Extremismo político cresce em vários países europeus preocupando analistas.",negativo
+"Crise migratória no Mediterrâneo regista número recorde de mortes em 2024.",negativo
+"Inflação persistente corrói poupanças de milhões de europeus.",negativo
+"Tensões comerciais entre Europa e China afetam exportadores europeus.",negativo
+"Seca histórica devasta agricultura no sul da Europa perdas avultadas.",negativo
+"Ataques terroristas em capital europeia deixam população em estado de choque.",negativo
+"Recessão ameaça economias da Europa Central após queda da produção industrial.",negativo
+"Crise habitacional em capitais europeias empurra classes médias para periferias.",negativo
+"Ondas de calor recordes matam milhares na Europa meridional no verão.",negativo
+"Comissão Europeia apresenta proposta de revisão do pacto de estabilidade.",neutro
+"Banco Central Europeu mantém taxas de juro inalteradas na reunião de outubro.",neutro
+"Cimeira europeia debate alargamento da UE a países dos Balcãs Ocidentais.",neutro
+"Parlamento Europeu vota nova diretiva sobre proteção de dados pessoais.",neutro
+"Presidência rotativa do Conselho da UE passa da Hungria para a Polónia.",neutro
+"Eurostat publica dados sobre crescimento económico do segundo trimestre.",neutro
+"Países europeus debatem reforma do sistema de asilo e migração.",neutro
+"Conselho Europeu reúne líderes para debater política externa e segurança.",neutro
+"Alemanha apresenta orçamento federal para o próximo ano ao Bundestag.",neutro
+"Comité de Basileia publica novas normas para regulação bancária europeia.",neutro
